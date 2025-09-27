@@ -30,7 +30,7 @@ The system uses PostgreSQL, Redis, and Express with TypeScript.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/playable-ads-backend.git
+git clone https://github.com/Chaitanya0076/playable-ads-backend.git
 cd playable-ads-backend
 ```
 
@@ -49,7 +49,7 @@ DATABASE_URL=postgresql://postgres:mysecretpassword@localhost:5432/playable_ads
 REDIS_URL=redis://localhost:6379
 JWT_SECRET=your_jwt_secret
 OUTPUT_DIR=./outputs
-PORT=4000
+PORT=3000
 ```
 
 ### 3. Start dependencies with Docker Compose
